@@ -1,15 +1,16 @@
 {
   "expo": {
-    "name": "kurcebinde",
-    "slug": "kurcebinde",
-    "version": "1.0.0",
+    "name": "PRO-KurCebinde",
+    "slug": "PRO-KurCebinde",
+    "version": "1.0.2",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
-    "scheme": "kurcebinde",
+    "scheme": "prokurcebinde",
     "userInterfaceStyle": "automatic",
     "newArchEnabled": true,
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "bundleIdentifier": "com.denizhansahin.prokurcebinde"
     },
     "android": {
       "adaptiveIcon": {
@@ -19,7 +20,8 @@
         "monochromeImage": "./assets/images/android-icon-monochrome.png"
       },
       "edgeToEdgeEnabled": true,
-      "predictiveBackGestureEnabled": false
+      "predictiveBackGestureEnabled": false,
+      "package": "com.denizhansahin.prokurcebinde",
     },
     "web": {
       "output": "static",

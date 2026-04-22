@@ -1,0 +1,29 @@
+sudo keytool -genkey -v -keystore 123456.keystore -alias my-key-alias -keyalg RSA -keysize 2048 -validity 10000
+şifre: 123456
+
+yeni:
+keytool -genkey -v -keystore my-release-key.keystore -keyalg RSA -keysize 2048 -validity 10000 -alias my-key-alias
+
+
+enizhan@Denizhan-MacBook-Pro app % keytool -genkey -v -keystore my-release-key.keystore -keyalg RSA -keysize 2048 -validity 10000 -alias my-key-alias
+Enter keystore password:  
+Re-enter new password: 
+What is your first and last name?
+  [Unknown]:  Denizhan Şahin
+What is the name of your organizational unit?
+  [Unknown]:  Space Teknopoli
+What is the name of your organization?
+  [Unknown]:  Space Teknopoli
+What is the name of your City or Locality?
+  [Unknown]:  Türkiye
+What is the name of your State or Province?
+  [Unknown]:  Türkiye
+What is the two-letter country code for this unit?
+  [Unknown]:  38
+Is CN=Denizhan Şahin, OU=Space Teknopoli, O=Space Teknopoli, L=Türkiye, ST=Türkiye, C=38 correct?
+  [no]:  yes
+
+Generating 2.048 bit RSA key pair and self-signed certificate (SHA256withRSA) with a validity of 10.000 days
+        for: CN=Denizhan Şahin, OU=Space Teknopoli, O=Space Teknopoli, L=Türkiye, ST=Türkiye, C=38
+[Storing my-release-key.keystore]
+denizhan@Denizhan-MacBook-Pro app % 
